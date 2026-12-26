@@ -14,7 +14,10 @@ MAX_DISTANCE = 0.65
 
 
 def answer_question(question: str, session_id: str = "default"):
-    query_embedding = generate_embeddings([question])[0]
+    query_embedding = generate_embeddings(
+    [question],
+    task_type="RETRIEVAL_QUERY"
+)[0]
 
     results = collection.query(
         query_embeddings=[query_embedding],

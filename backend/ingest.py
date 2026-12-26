@@ -20,7 +20,11 @@ def ingest_documents():
     print("3. Generating embeddings...")
 
     texts = [chunk["text"] for chunk in chunks]
-    embeddings = generate_embeddings(texts)
+    
+    embeddings = generate_embeddings(
+    texts,
+    task_type="RETRIEVAL_DOCUMENT"
+)
 
     print("4. Saving to ChromaDB...")
 

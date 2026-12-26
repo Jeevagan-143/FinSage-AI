@@ -2,15 +2,6 @@
 fastapi
 uvicorn[standard]
 pymupdf
-sentence-transformers
 chromadb
 google-genai
 python-dotenv
-pydantic
-numpy
-pytest
-httpx
-
-
-
-
